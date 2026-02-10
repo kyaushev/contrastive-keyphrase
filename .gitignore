@@ -1,0 +1,33 @@
+# Environments
+.venv/
+.uv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+.~lock.*
+
+# Data and outputs
+data/
+outputs/
+logs/
+checkpoints/
+predictions/
+*.parquet
+stopword_candidates.csv

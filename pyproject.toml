@@ -1,0 +1,11 @@
+[project]
+name = "contrast"
+version = "0.1.0"
+description = "Contrastive keyphrase extraction and ranking"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+
+dependencies = []
+
+[tool.uv]
+
